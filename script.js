@@ -6,15 +6,15 @@ const textoResultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
     {
-        enunciado: "Vocẽ conhce bem Isabele?",
+        enunciado: "Vocẽ conhece bem Isabele?",
         alternativas: [
             {
                 texto: "Sim!",
-                afirmacao: "Vamos descobrir se é verdade! "
+                afirmacao: "Muito bem, ! "
             },
             {
                 texto: "Não.",
-                afirmacao: "Vamos ver se você acerta!!"
+                afirmacao: "Valeu a tentativa,"
             }
         ]
     },
@@ -27,15 +27,15 @@ const perguntas = [
             },
             {
                 texto: "15",
-                afirmacao: "Ela já está mais velha!!"
+                afirmacao: ""
             }
         ]
     },
     {
-        enunciado: "Após a elaboração do trabalho escrito, a professora realizou um debate entre a turma para entender como foi realizada a pesquisa e escrita. Nessa conversa também foi levantado um ponto muito importante: como a IA impacta o trabalho do futuro. Nesse debate, como você se posiciona?",
+        enunciado: " ",
         alternativas: [
             {
-                texto: "Defende a ideia de que a IA pode criar novas oportunidades de emprego e melhorar habilidades humanas.",
+                texto: "",
                 afirmacao: "Vem impulsionando a inovação na área de IA e luta para abrir novos caminhos profissionais com IA."
             },
             {
@@ -111,5 +111,4 @@ function mostraResultado() {
 }
 
 mostraPergunta();
-
 
